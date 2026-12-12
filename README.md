@@ -12,4 +12,17 @@ Consolidar os fundamentos da área de TI passo a passo, documentando o que estou
 
 ## 📌 Como acompanhar
 Cada pasta ou arquivo reúne anotações e códigos simples feitos durante os estudos. O foco aqui é consistência e aprendizado contínuo.
+## Registro de Evolução
+
+### Exercício 01 — Classificação de Prioridade (`01-prioridade-tarefa.py`)
+- **Regra:** Definir a prioridade de uma tarefa cruzando urgência e impacto.
+- **Lógica:** Uso de `.strip().lower()` para padronizar entradas e estrutura `if / elif / else` avaliando primeiro o caso crítico.
+
+### Exercício 02 — Controle de Jornada (`02-controle-jornada.py`)
+- **Regra:** Detetar excesso de horas seguidas ou tempo elevado sem pausa.
+- **Lógica:** Uso de `float()` para valores decimais e condições com `>` e `>=`.
+
+### Exercício 03 — Checklist Operacional (`03-checklist-operacional.py`)
+- **Regra:** Conferir itens obrigatórios antes do início de uma atividade e listar pendências.
+- **Lógica:** Armazenamento em lista, percurso com `for` e acumulação de itens não concluídos.
 
