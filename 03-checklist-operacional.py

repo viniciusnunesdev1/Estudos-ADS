@@ -1,0 +1,24 @@
+# Exercício 03: Validação de checklist operacional
+# Objetivo: praticar listas, ciclo 'for' e contagem de pendências
+
+itens_checklist = [
+    "Verificar escala do turno",
+    "Conferir equipamentos e acessos",
+    "Validar comunicação da equipe",
+    "Registrar pendências do turno anterior"
+]
+
+pendentes = []
+
+for item in itens_checklist:
+    resposta = input(f"Item '{item}' concluído? (s/n): ").strip().lower()
+    if resposta != "s":
+        pendentes.append(item)
+
+print("\n--- Resumo do Checklist ---")
+if len(pendentes) == 0:
+    print("Status: Liberado para iniciar a operação.")
+else:
+    print(f"Status: Bloqueado. Existem {len(pendentes)} pendência(s):")
+    for pendencia in pendentes:
+        print(f"- {pendencia}")
