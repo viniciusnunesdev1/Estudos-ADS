@@ -25,4 +25,12 @@ Cada pasta ou arquivo reúne anotações e códigos simples feitos durante os es
 ### Exercício 03 — Checklist Operacional (`03-checklist-operacional.py`)
 - **Regra:** Conferir itens obrigatórios antes do início de uma atividade e listar pendências.
 - **Lógica:** Armazenamento em lista, percurso com `for` e acumulação de itens não concluídos.
+- 
+- ### Exercício 04 — Simulador e Validador de Escala 6x1 (`04-projeto-escala-6x1.py`)
+- **Regra:** Simular o rodízio semanal de 150 colaboradores, isolar férias (`status: FERIAS`) sem quebrar o equilíbrio dos ativos e validar limites configuráveis de folgas e carga horária.
+- **Lógica:** Separação de parâmetros em constantes, geração em lote, laços `for` com `continue`, validação de inconsistências e resumo de cobertura diária.
+
+### Limitações e próximos passos
+- Os parâmetros de jornada e folgas são configuráveis no próprio script; confirma sempre a legislação, decreto e convenção coletiva vigentes antes de aplicar em produção.
+- Ainda não contempla períodos de férias por data, atestados, banco de horas nem exportação CSV.
 
