@@ -32,5 +32,9 @@ Cada pasta ou arquivo reúne anotações e códigos simples feitos durante os es
 
 ### Limitações e próximos passos
 - Os parâmetros de jornada e folgas são configuráveis no próprio script; confirma sempre a legislação, decreto e convenção coletiva vigentes antes de aplicar em produção.
-- Ainda não contempla períodos de férias por data, atestados, banco de horas nem exportação CSV.
+
+- ## Planilha da Escala 6x1
+
+- **Baixar planilha (.xlsx):** [escala_6x1_150_colaboradores.xlsx](https://raw.githubusercontent.com/viniciusnunesdev1/Estudos-ADS/main/escala_6x1_150_colaboradores.xlsx)
+- **Como abrir:** clique no link acima para baixar (ou abra o arquivo no repositório e use **View raw** / **Download**). Depois abra no Excel, LibreOffice Calc ou importe no Google Sheets.
 
